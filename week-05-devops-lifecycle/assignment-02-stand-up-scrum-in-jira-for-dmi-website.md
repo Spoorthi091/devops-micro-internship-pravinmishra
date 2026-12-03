@@ -153,7 +153,7 @@ Locate the Burndown Chart for Sprint 1 so it is ready for later progress trackin
 
 #### Screenshot 12 — Burndown Chart page opened for Sprint 1
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="Screenshot (646)" src="https://github.com/user-attachments/assets/6c1de550-1210-4679-bbdd-084e4c1eca60" />
 
 ---
 
