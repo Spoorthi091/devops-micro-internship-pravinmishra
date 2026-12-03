@@ -64,7 +64,8 @@ Add your screenshot here.
 
 #### Screenshot 6 — Jira Story comment showing the Day 1 Daily Scrum update
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e19404f8-2bed-43a8-9a23-c2bfe36b3386" />
+
 
 ---
 
