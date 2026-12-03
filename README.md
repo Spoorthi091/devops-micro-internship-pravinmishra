@@ -134,8 +134,8 @@ This is not a course. It is an internship-style program — real deployments, re
 | 01 | Success Mindset | ✅ Completed| ✅ Solved| https://www.linkedin.com/posts/spoorthi-dudati-33aa09421_devops-dmi-learningjourney-share-7505609137053937664-HBa0/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGsdRp4BJnoD-iY2UI4dRgCNcyoR7WfiwW4| https://medium.com/@dudatispoorthi/my-success-mindset-building-the-2-0-version-of-myself-8877fb07537a?postPublishedType=initial |
 | 02 | Agentic AI with Claude Code | ✅ Completed | ⏳ ✅ Solved
  | https://www.linkedin.com/posts/spoorthi-dudati-33aa09421_dmibypravinmishra-agenticai-claudecode-share-7512537202820698112-vxKJ/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGsdRp4BJnoD-iY2UI4dRgCNcyoR7WfiwW4 | https://medium.com/@dudatispoorthi/reflection-week-2-dff4b1978198?postPublishedType=repub|
-| 03 | Linux & Bash for DevOps | ✅ Completed  |✅ Solved | https://www.linkedin.com/posts/spoorthi-dudati-33aa09421_dmibypravinmishra-agenticai-claudecode-share-7513643665160908801-do-u/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGsdRp4BJnoD-iY2UI4dRgCNcyoR7WfiwW4| — |
-| 04 | Git & GitHub | ⬜ Not Started | ⏳ Pending | — | — |
+| 03 | Linux & Bash for DevOps | ✅ Completed  |✅ Solved | https://www.linkedin.com/posts/spoorthi-dudati-33aa09421_dmibypravinmishra-agenticai-claudecode-share-7513643665160908801-do-u/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGsdRp4BJnoD-iY2UI4dRgCNcyoR7WfiwW4| https://medium.com/@dudatispoorthi/week-03-linux-incident-response-with-bash-nginx-and-claude-code-f6e38a6f90e1 |
+| 04 | Git & GitHub |✅ Completed   | ✅ Solved | — | — |
 | 05 | DevOps Lifecycle & Agile | ⬜ Not Started | ⏳ Pending | — | — |
 | 06 | AWS Cloud | ⬜ Not Started | ⏳ Pending | — | — |
 | 07 | Azure Cloud | ⬜ Not Started | ⏳ Pending | — | — |
