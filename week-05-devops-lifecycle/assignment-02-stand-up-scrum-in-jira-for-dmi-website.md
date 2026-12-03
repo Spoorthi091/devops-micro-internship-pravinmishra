@@ -72,13 +72,15 @@ Break down S2 (Primary button color refresh) and S4 (Footer with version and dat
 
 #### Screenshot 5 — S2 showing all four Sub-tasks
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/08bb6ce8-b032-40a7-b490-36b9319b14b6" />
+
 
 ---
 
 #### Screenshot 6 — S4 showing all four Sub-tasks
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e2dfd149-1150-4178-8f26-9438bfd0c346" />
+
 
 ---
 
@@ -90,9 +92,10 @@ Apply the `frontend` label to S1, S2, S3, S5, and S6, and the `devops` label to 
 
 ### Evidence
 
-#### Screenshot 7 — Backlog or Story details showing labels applied to at least two visible Stories
+#### Screenshot 7 — Backlog or Story details showing labels applied to at least two visible Story
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/222daa13-6436-4b80-be36-b7f55594af66" />
+<img width="1920" height="1080" alt="Screenshot (640)" src="https://github.com/user-attachments/assets/4431198f-d068-427d-83d6-ab18a6082bbe" />
 
-Add your screenshot here.
 
 ---
 
