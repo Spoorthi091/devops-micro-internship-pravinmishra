@@ -93,7 +93,8 @@ Update the footer so the deployment date is generated automatically (or updated 
 
 #### Screenshot 9 — README snippet documenting the footer and date behavior
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c40ed686-3d0c-4364-b435-961b32ea6cf7" />
+
 
 ---
 
