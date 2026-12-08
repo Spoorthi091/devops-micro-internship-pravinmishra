@@ -79,13 +79,15 @@ Update the footer so the deployment date is generated automatically (or updated 
 
 #### Screenshot 7 — Code editor showing the footer and date logic or deployment-time template snippet
 
-Add your screenshot here.
+<img width="1366" height="728" alt="image" src="https://github.com/user-attachments/assets/78c920d5-4190-4cbe-831d-d18833e8b720" />
+
 
 ---
 
 #### Screenshot 8 — EC2 browser view showing the updated footer with the current date
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/96d6e68b-6cc1-4f76-a72d-cd2d835bad66" />
+
 
 ---
 
