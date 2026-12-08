@@ -103,8 +103,7 @@ https://github.com/Spoorthi091/devops-micro-internship-pravinmishra
 ## LinkedIn post URL
 
 Paste your forked repository URL here:
-
-`Add your URL here`
+https://www.linkedin.com/posts/spoorthi-dudati-33aa09421_devops-bash-linux-share-7513610649902645248-9lOD/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGsdRp4BJnoD-iY2UI4dRgCNcyoR7WfiwW4
 ---
 
 # Completion Checklist
