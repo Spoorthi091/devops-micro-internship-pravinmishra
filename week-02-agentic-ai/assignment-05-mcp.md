@@ -99,7 +99,7 @@ Verify MCP functionality by retrieving real-time data from your GitHub account u
 
 Paste your forked repository URL here:
 
-`Add your URL here`
+https://github.com/Spoorthi091/devops-micro-internship-pravinmishra
 
 ---
 
