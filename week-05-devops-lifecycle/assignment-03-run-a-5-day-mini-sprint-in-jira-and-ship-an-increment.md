@@ -100,7 +100,8 @@ Update the footer so the deployment date is generated automatically (or updated 
 
 #### Screenshot 10 — Jira Story comment showing the Day 2 Daily Scrum update
 
-Add your screenshot here.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/23191afe-3a16-42a2-89a9-417dd6365ad5" />
+
 
 ---
 
